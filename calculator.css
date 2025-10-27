@@ -1,0 +1,135 @@
+#Maincontainer {
+    position:relative;
+    width: 600px;
+    border: 2px solid gray;
+    border-radius: 6px;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: 2px 2px 12px #214761;
+    padding: 40px;
+    border: none;
+    height: 500px;
+    z-index: 10;
+}
+.headRadio {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+.SIlabel {
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: 10px;
+    
+    ;
+
+}
+
+input[type="number"]{
+    width: 400px;
+    height: 20px;
+    font-size: 20px;
+    padding: 10px;
+    ;
+}
+
+select {
+    width: 423px;   
+    height: 50px; 
+    font-size: 18px;
+    padding: 10px;
+    
+}
+
+
+button {
+    width: 530px;
+
+    background-color: #272AF5;
+    border-radius: 8px;
+    font-size: 20px;
+    padding: 10px;
+    /* margin-right: 10px;
+    margin-left: 40px; */
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+    border: none;
+    box-shadow: 0px 4px 6px rgba(39, 42, 245, 0.4);
+}
+
+button:hover {
+    background-color: #1b1ecf;
+    box-shadow: 0px 6px 12px rgba(39, 42, 245, 0.6);
+    transform: translateY(-2px);
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 0 20px;
+}
+
+#outputdiv {
+    margin-top: 20px;
+    font-size: 20px;
+    ;
+}
+
+#SIBOX,
+#BMIBOX,
+#CALOBOX {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 40px;
+
+    padding: 40px;
+}
+#OUTPUTBOX{
+    position: absolute;
+    top:0px;
+    right:0px;
+    height:0;
+    width:0;
+    
+    margin-top: 20px;
+    margin-bottom: 40px;
+    
+    color:white;
+    font-size: 20px;
+   padding:10px;
+    border-radius: 6px;
+    z-index:0;
+    transition: 1000ms;
+
+  
+
+}
+#OUTPUTBOX.show {
+   
+    background-color: #1b1ecf;
+   height:auto;
+   width:auto;
+    top:0px;
+    right:-250px;
+   
+}
+
+
+#BoxContainer {
+    position: relative;
+    width: 600px;
+    margin: auto;
+    
+    padding: 20px;
+    border: none;
+    height: 300px;
+    text-align: left;
+}

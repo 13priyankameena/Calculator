@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="calculator.css">
+    <script src="Calculator.js" defer></script>
+    <title>Calculator</title>
+    <style>
+        #SIBOX {
+            display: block;
+        }
+
+        #BMIBOX {
+            display: none;
+        }
+
+        #CALOBOX {
+            display: none;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1 style="text-align: center;margin:auto;">Calculator</h1>
+    <!-- SIMPLE INTEREST CALCULATOR -->
+
+    <div id="Maincontainer">
+
+        <header>
+            <input type="radio" name="Calculator" value="SI" id="SIradio" onclick="showSI()" checked>
+            <label for="SI" class="headRadio">Simple Interest</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+            <input type="radio" name="Calculator" value="BMI" id="BMIradio" onclick="showBMI()">
+            <label for="BMI" class="headRadio"> Mass Index</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+            <input type="radio" name="Calculator" value="CALO" id="CALOradio" onclick="showCALO()">
+            <label for="CALO" class="headRadio">Calory Calculator</label> &nbsp;
+        </header>
+
+
+        <div id="BoxContainer">
+
+
+            <div id="SIBOX">
+
+                <table>
+                    <tr>
+                        <td> <label for="principal" class="SIlabel">Principle :</label></td>
+                        <td><input type="number" id="principal" placeholder="Enter Principal Amount">&nbsp;&nbsp;$</td>
+                    </tr>
+                    <tr>
+                        <td><label for="rate"
+                                class="SIlabel">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rate&nbsp;:</label></td>
+                        <td><input type="number" id="rate" placeholder="Enter Rate">&nbsp;&nbsp;% </td>
+                    </tr>
+                    <tr>
+                        <td><label for="time" class="SIlabel">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Time&nbsp;:</label>
+                        </td>
+                        <td><input type="number" id="time" placeholder="Enter Year">&nbsp;&nbsp;Year</td>
+                    </tr>
+
+
+
+                </table>
+                <button id="btnclc" type="button" onclick="calculateSI()" onclick="showOutputBox">Calculate</button>
+
+                <!-- 
+                <div id="outputdiv">
+                    <label id="outputSI"></label>
+                </div> -->
+
+
+            </div>
+            <!--  END OF SI CALCULATOR -->
+
+            <!-- BODY MASS INDEX -->
+
+            <div id="BMIBOX">
+
+                <table>
+                    <tr>
+                        <td><label for="height" class="SIlabel">Height :</label></td>
+                        <td><input type="number" id="height" placeholder="Enter Height">&nbsp;&nbsp;meter</td>
+                    </tr>
+                    <tr>
+                        <td> <label for="weight" class="SIlabel">Weight :</label></td>
+                        <td><input type="number" id="weight" placeholder="Enter Weight">&nbsp;&nbsp;kg</td>
+                    </tr>
+                </table>
+                <button id="btnclc" type="button" onclick="calculateBMI()">Calculate</button>
+
+                <!-- <div id="outputdiv">
+                    <label id="outputBMI"></label>
+                </div> -->
+            </div>
+
+            <div id="CALOBOX">
+                <table>
+
+                    <tr>
+                        <td><label for="gender" class="SIlabel">Gender :&nbsp;&nbsp;</label></td>
+                        <td>
+                            <input type="radio" id="male" name="gender" value="male">
+                            <label for="male" class="SIlabel">Male</label>
+                            <input type="radio" id="female" name="gender" value="female">
+                            <label for="female" class="SIlabel">Female</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><label for="age" class="SIlabel">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Age :</label></td>
+                        <td><input type="number" id="age" placeholder="Enter age">&nbsp;&nbsp;year</td>
+                    </tr>
+                    <tr>
+                        <td><label for="height" class="SIlabel">Height :</label></td>
+                        <td><input type="number" id="CALheight" placeholder="Enter Height">&nbsp;&nbsp;meter</td>
+                    </tr>
+                    <tr>
+                        <td> <label for="weight" class="SIlabel">Weight :</label></td>
+                        <td><input type="number" id="CALweight" placeholder="Enter Weight">&nbsp;&nbsp;kg</td>
+                    </tr>
+                    <tr>
+                        <td><label for="activity" class="SIlabel">Activity :</label></td>
+                        <td>
+                            <select id="activity">
+                                <option>Select</option>
+                                <option value="1.2">Sedentary (little or no exercise)</option>
+                                <option value="1.375">Lightly active (light exercise/sports 1-3 days/week)</option>
+                                <option value="1.55">Moderately active (moderate exercise/sports 3-5 days/week)</option>
+                                <option value="1.725">Very active (hard exercise/sports 6-7 days a week)</option>
+                                <option value="1.9">Super active (very hard exercise/sports & physical job or 2x
+                                    training)</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                </table>
+                <button id="btnclc" type="button" onclick="calculateCALO()">Calculate</button>
+                <!-- <div id="outputdiv">
+                    <label id="outputCAL"></label>
+                </div> -->
+
+            </div>
+            <!-- END OF Calory CALCULATOR -->
+
+
+        </div>
+        <div id="OUTPUTBOX">
+            
+            
+ <span id="closeBtn" onclick="hideOutputBox()" 
+          style="cursor:pointer; float:right; font-size:24px; font-weight:bold;">&times;</span>
+            <div id="outputdiv">
+                <label id="outputSI"></label>
+                <label id="outputBMI"></label>
+                <label id="outputCAL"></label>
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+</body>
+
+</html>
